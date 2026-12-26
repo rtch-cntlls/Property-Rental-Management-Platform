@@ -1,5 +1,7 @@
 # E-Rent – Property Rental Management Platform
-
+<p align="center">
+  <img src="public/images/landing.png" alt="E-Rent Banner" width="100%">
+</p>
 A web application for listing and managing rental properties, designed to simplify property rentals and accommodation management. This academic project was developed in 2025.
 
 The application was built using Laravel and Bootstrap 5, with features for property listings, rental bookings, and property management.
