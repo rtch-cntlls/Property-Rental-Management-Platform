@@ -4,9 +4,18 @@
 <p align="center">
   <img src="public/images/landing.png" alt="E-Rent Banner" width="100%">
 </p>
-A web application for listing and managing rental properties, designed to simplify property rentals and accommodation management. This academic project was developed in 2025.
+A full-stack web application for listing and managing rental properties, designed to simplify property rentals and accommodation management. This academic project was developed in 2025.
 
 The application was built using Laravel and Bootstrap 5, with features for property listings, rental bookings, and property management.
+
+## Project Information
+
+| Detail | Description |
+|---|---|
+| Project Category | Full-Stack Web Application |
+| Application | Property Rental Management Platform |
+| Developed | 2025 |
+| Platform | Web |
 
 ## Technology Stack
 
@@ -14,6 +23,7 @@ The application was built using Laravel and Bootstrap 5, with features for prope
 |---|---|
 | Laravel 12 | Backend Framework |
 | PHP 8.3 | Programming Language |
+| Blade | Templating Engine |
 | Bootstrap 5 | Frontend Framework |
 | MySQL | Database Management |
 | JavaScript | Frontend Functionality |
@@ -34,7 +44,7 @@ Follow these steps to run the project locally.
 
 ### Prerequisites
 
-- PHP
+- PHP 8.3 or later
 - Composer
 - MySQL
 
@@ -49,7 +59,7 @@ git clone https://github.com/rtch-cntlls/Property-Rental-Management-Platform.git
 **2. Navigate to the project directory**
 
 ```bash
-cd Property-Rental-Management-Platform
+cd Flight Booking and Airline Management System
 ```
 
 **3. Install PHP dependencies**
@@ -72,7 +82,7 @@ php artisan key:generate
 
 **6. Configure the database**
 
-Update the database settings in your `.env` file:
+Create a MySQL database, then update the database configuration in your `.env` file.
 
 ```env
 DB_CONNECTION=mysql
@@ -95,25 +105,9 @@ php artisan migrate
 php artisan serve
 ```
 
-Open the application at `http://127.0.0.1:8000`.
+Open the application in your browser:
 
-## Project Information
+```text
+http://127.0.0.1:8000
+```
 
-| Detail | Description |
-|---|---|
-| Project Type | Academic Project / Open Source |
-| Project Category | Web Application |
-| Application | Property Rental Management Platform |
-| Developed | 2025 |
-| Academic Level | junior (3rd year) |
-| Platform | Web |
-
-## Contributing
-
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository.
-2. Create a new branch.
-3. Make your changes.
-4. Commit and push your changes.
-5. Submit a pull request.
